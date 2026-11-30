@@ -8,22 +8,25 @@ aospa-shadedark | https://github.com/aospa-shadedark |
 AresOS | https://github.com/AresOS-AOSP
 ASCP | https://github.com/Pixelify-AOSP | https://t.me/ascp_marble, https://t.me/ascpos_marble
 AstralOS Project | https://github.com/AstralOSProject | https://discord.gg/WCUbsQx3kE
+Aurora-AOSP | https://github.com/Aurora-AOSP | 
 AviumUI | https://github.com/AviumUI | https://t.me/aviumuichat, https://t.me/avium_update, https://t.me/AviumUI
+AxionAOSP | https://github.com/AxionAOSP | https://t.me/AxionOS_android_chat, https://t.me/AxionOS_android, https://t.me/AxionOS_android_builders
 AyakaUI | https://github.com/AyakaUI | https://t.me/AyakaUIChat, https://t.me/AyakaUI
 BaikalOS | https://github.com/baikalos | https://baikalos.ru
+BenzeneOS | https://github.com/BenzeneOS | 
 BlazeAOSP | https://github.com/ProjectBlaze-Staging | 
 BlissROMs | https://github.com/BlissRoms | https://t.me/Team_Bliss_Community, https://t.me/BlissROM_Updates
 Bootleggers-ROTL | https://github.com/Bootleggers-ROTL | https://t.me/keepthebootleg
 brokenlab | https://github.com/cringe-stuff-at-2am | 
 Budík OS | https://github.com/BudikOS | https://budikstore.org
 CaesiumDesktop | https://github.com/CaesiumDesktop | 
+CaesiumOS Next | https://github.com/CaesiumOS-Next | 
 CalyxOS | https://github.com/calyxos | https://t.me/CalyxOSpublic
 CarbonOS-Rom | https://github.com/CarbonOS-Rom | https://t.me/CarbonOSaosp
 CharaROM | https://github.com/CharaROMAndroid | https://t.me/bunnypaddev
 crDroid | https://github.com/crdroidandroid | https://t.me/crDroidAndroid, https://t.me/crDroidUpdates
-crDroid X | https://github.com/crdroidx | https://t.me/gwolf2u
+DeltaPrjkts Main Orgs. /// Lunar TempoUX | https://github.com/DeltaPrjkts | https://t.me/deltaprjkts
 DerpFest AOSP | https://github.com/DerpFest-AOSP | https://t.me/DerpFestAOSP, https://t.me/derpfestupdates
-DescartesOS | https://github.com/DescartesOS | 
 DiamaneOS | https://github.com/DiamaneOS | https://diamaneos.de
 Edith-AOSP | https://github.com/Edith-AOSP |
 Evolution X | https://github.com/Evolution-X | https://discord.gg/Evolution-X, https://t.me/EvolutionXOfficialROM, https://t.me/EvolutionXOfficial, https://t.me/EvolutionXUpdates
@@ -53,14 +56,13 @@ Neoteric-OS | https://github.com/Neoteric-OS | https://t.me/neotericfam, https:/
 Paranoid (AOSPA) | https://github.com/AOSPA | https://t.me/stayparanoid, https://t.me/paranoidandroidofficial
 PenguinOS | https://github.com/Project-PenguinOS | https://t.me/PenguinOSChatroom, https://t.me/PenguinOSChannel
 PenguinOS-Vanilla | https://github.com/PenguinOS-Vanilla
-PixelLines | https://github.com/PixelLines | https://t.me/PixelL1nes
 PixelOS | https://github.com/PixelOS-AOSP | https://t.me/pixeloschat, https://t.me/PixelOSOfficial
 PixelOS-CLO | https://github.com/PixelOS-CLO |
+PixelOS-GM | https://github.com/pos-gm |
 Project Infinity X | https://github.com/ProjectInfinity-X | https://t.me/InfinityXGroup, https://t.me/InfinityXUpdate, https://t.me/ProjectInfinityX
 Project Mist OS | https://github.com/Project-Mist-OS | https://t.me/MistOSDiscussion, https://t.me/MistOSUpdate
 Project Shinkai | https://github.com/ShinkaiProject | https://t.me/Mnskkyy
 Project Yugen | https://github.com/YugenProject | 
-ResurrectedRemixOS | https://github.com/ResurrectedRemixOS | https://t.me/+qLz0jQ_ERZRlM2Ux, https://t.me/OP13CustomRoms, https://t.me/OnePlus11CustomRoms, https://t.me/rr_myron
 Rising Revived OSS | https://github.com/RisingOS-Revived | https://t.me/RisingRevived
 RuriseOS | https://github.com/RuriseOS |
 SHIFTPHONES | https://github.com/SHIFTPHONES | https://shift.eco
@@ -74,6 +76,7 @@ WitAqua | https://github.com/WitAqua | https://witaqua.org
 Wtf!OS | https://github.com/Wtf-OS | 
 YAAP | https://github.com/YAAP | https://t.me/yaapcommon, https://t.me/yaapupdates
 Yasvara AOSP | https://github.com/Yasvara | 
+ZeroOne-OS | https://github.com/ZeroOne-OS | 
 
 ## Android 16
 
@@ -83,13 +86,11 @@ AICP | https://github.com/AICP | https://discord.gg/nMQUVRD
 AlphaDroid | https://github.com/AlphaDroid-Project | https://t.me/alphadroid_chat
 AndroidOne Experience | https://github.com/AndroidOne-Experience | 
 ArkUI.Project | https://github.com/ArkUI-Project | https://ark-ui.org
-AxionAOSP | https://github.com/AxionAOSP | https://t.me/AxionOS_android_chat, https://t.me/AxionOS_android, https://t.me/AxionOS_android_builders
-DeltaPrjkts Main Orgs. /// Lunar TempoUX | https://github.com/DeltaPrjkts | https://t.me/deltaprjkts
+GazaOS | https://github.com/GazaOS | https://t.me/GazaOS
 LOS Modified | https://github.com/LOSModified |
 Lunaris-AOSP | https://github.com/Lunaris-AOSP | https://t.me/lunaris_hub, https://t.me/lunaris_update, https://t.me/lunaris_dailyUP
 NervAOSP | https://github.com/NervAOSP |
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
-PixelOS-GM | https://github.com/pos-gm |
 Project Sakura | https://github.com/ProjectSakura | https://t.me/ProjectSakura, https://t.me/ProjectSakuraUpdates, https://t.me/ProjectSakuraNews
 StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
