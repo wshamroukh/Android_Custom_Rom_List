@@ -5,6 +5,7 @@ on:
     inputs:
       days: { description: "Activity window (days)", default: "60" }
       latest: { description: "Latest Android version (0 = detect)", default: "0" }
+      automerge: { description: "Merge the pull request automatically", type: boolean, default: true }
 permissions:
   contents: write
   pull-requests: write
@@ -37,6 +38,7 @@ jobs:
             rom-scout-out/README.diff
             rom-scout-out/candidates.json
       - name: Open pull request
+        id: cpr
         uses: peter-evans/create-pull-request@v6
         with:
           branch: rom-scout/update
@@ -45,3 +47,19 @@ jobs:
           body-path: rom-scout-out/pr-body.md
           add-paths: README.md
           delete-branch: true
+      - name: Auto-merge
+        if: >
+          inputs.automerge != false &&
+          (steps.cpr.outputs.pull-request-operation == 'created' ||
+           steps.cpr.outputs.pull-request-operation == 'updated')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
+        run: |
+          # Safety gate: a run that hit the removal cap needs a human look.
+          if grep -q "Removals skipped" rom-scout-out/pr-body.md; then
+            gh pr comment "$PR" --body "Not merged automatically: the removal safeguard was triggered. Please review."
+            echo "Left PR #$PR open for review"; exit 0
+          fi
+          gh pr merge "$PR" --squash --delete-branch
+          echo "Merged PR #$PR"
