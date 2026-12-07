@@ -92,6 +92,7 @@ ArkUI.Project | https://github.com/ArkUI-Project | https://ark-ui.org
 GazaOS | https://github.com/GazaOS | https://t.me/GazaOS
 LOS Modified | https://github.com/LOSModified |
 Lunaris-AOSP | https://github.com/Lunaris-AOSP | https://t.me/lunaris_hub, https://t.me/lunaris_update, https://t.me/lunaris_dailyUP
+MINI-V Android | https://github.com/MINI-V-Android | 
 NervAOSP | https://github.com/NervAOSP |
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
