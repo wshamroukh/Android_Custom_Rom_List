@@ -7,7 +7,6 @@ Androidfuckery | https://github.com/androidfuckery |
 aospa-shadedark | https://github.com/aospa-shadedark |
 AresOS | https://github.com/AresOS-AOSP
 ASCP | https://github.com/Pixelify-AOSP | https://t.me/ascp_marble, https://t.me/ascpos_marble
-AstralOS Project | https://github.com/AstralOSProject | https://discord.gg/WCUbsQx3kE
 Atelier | https://github.com/Atelier-AOSP | 
 Aurora-AOSP | https://github.com/Aurora-AOSP | 
 AviumUI | https://github.com/AviumUI | https://t.me/aviumuichat, https://t.me/avium_update, https://t.me/AviumUI
@@ -29,6 +28,7 @@ clo-for-macan | https://github.com/clo-for-macan |
 crDroid | https://github.com/crdroidandroid | https://t.me/crDroidAndroid, https://t.me/crDroidUpdates
 DeltaPrjkts Main Orgs. /// Lunar TempoUX | https://github.com/DeltaPrjkts | https://t.me/deltaprjkts
 DerpFest AOSP | https://github.com/DerpFest-AOSP | https://t.me/DerpFestAOSP, https://t.me/derpfestupdates
+Descartes-QPR2 | https://github.com/Descartes-QPR2 | 
 DiamaneOS | https://github.com/DiamaneOS | https://diamaneos.de
 Edith-AOSP | https://github.com/Edith-AOSP |
 Evolution X | https://github.com/Evolution-X | https://discord.gg/Evolution-X, https://t.me/EvolutionXOfficialROM, https://t.me/EvolutionXOfficial, https://t.me/EvolutionXUpdates
@@ -37,6 +37,8 @@ Frosty | https://github.com/frosty-aosp |
 Fundamental OS | https://github.com/FundamentalOS | https://fundamentalos.org
 GrapheneOS | https://github.com/GrapheneOS | https://t.me/GrapheneOS
 Good4Nothing-AOSP | https://github.com/Good4Nothing-AOSP | https://t.me/G4NChat
+GraphiumOS | https://github.com/GraphiumOS | 
+HachimiAOSP | https://github.com/HachimiAOSP | 
 Halcyon | https://github.com/halcyonproject | https://t.me/hlcynprjct, https://t.me/hlcynprjctchat
 Halcyon - Calla Lily | https://github.com/hlcyn-callalily |
 halogenOS | https://github.com/halogenOS | https://t.me/halogenOS, https://discord.gg/jqEvUNWHWD, https://t.me/xos_news
@@ -62,6 +64,7 @@ PixelOS-CLO | https://github.com/PixelOS-CLO |
 PixelOS-GM | https://github.com/pos-gm |
 Project 404 | https://github.com/P-404 | https://t.me/project_404, https://t.me/project404channel, https://project404.xyz
 Project Infinity X | https://github.com/ProjectInfinity-X | https://t.me/InfinityXGroup, https://t.me/InfinityXUpdate, https://t.me/ProjectInfinityX
+Project Matrixx Revived | https://github.com/Project-Matrixx-Revived | 
 Project Mist OS | https://github.com/Project-Mist-OS | https://t.me/MistOSDiscussion, https://t.me/MistOSUpdate
 Project Shinkai | https://github.com/ShinkaiProject | https://t.me/Mnskkyy
 QPR2 A17 Staging | https://github.com/QPR2-A17-Staging | 
@@ -96,5 +99,5 @@ MINI-V Android | https://github.com/MINI-V-Android |
 NervAOSP | https://github.com/NervAOSP |
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
-Project Sakura | https://github.com/ProjectSakura | https://t.me/ProjectSakura, https://t.me/ProjectSakuraUpdates, https://t.me/ProjectSakuraNews
 StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
+YRRPs | https://github.com/YRRPs | 
