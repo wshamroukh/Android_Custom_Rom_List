@@ -56,6 +56,8 @@ Miku UI | https://github.com/Miku-UI | https://t.me/mikuuirelease
 MosaicOS | https://github.com/Mosaic-OS | https://mosaicos.io
 nasgoros | https://github.com/nasgoros | 
 Neoteric-OS | https://github.com/Neoteric-OS | https://t.me/neotericfam, https://t.me/NeotericOS_Chat
+NEXTAOSP | https://github.com/NEXTAOSP | 
+OrionOS | https://github.com/OrionOS-Project | https://t.me/OrionOS_Update, https://t.me/OrionOS_prjkt, https://orionos.tech
 Paranoid (AOSPA) | https://github.com/AOSPA | https://t.me/stayparanoid, https://t.me/paranoidandroidofficial
 PenguinOS | https://github.com/Project-PenguinOS | https://t.me/PenguinOSChatroom, https://t.me/PenguinOSChannel
 PenguinOS-Vanilla | https://github.com/PenguinOS-Vanilla
@@ -67,6 +69,7 @@ Project Infinity X | https://github.com/ProjectInfinity-X | https://t.me/Infinit
 Project Matrixx Revived | https://github.com/Project-Matrixx-Revived | 
 Project Mist OS | https://github.com/Project-Mist-OS | https://t.me/MistOSDiscussion, https://t.me/MistOSUpdate
 Project Shinkai | https://github.com/ShinkaiProject | https://t.me/Mnskkyy
+ProjectSakura | https://github.com/ProjectSakura-Stagging | https://t.me/ProjectSakuraChat
 QPR2 A17 Staging | https://github.com/QPR2-A17-Staging | 
 ResurrectedRemixOS | https://github.com/ResurrectedRemixOS | https://t.me/+qLz0jQ_ERZRlM2Ux, https://t.me/RR_Updates, https://t.me/OP13CustomRoms, https://t.me/OnePlus11CustomRoms
 Rising Revived OSS | https://github.com/RisingOS-Revived | https://t.me/RisingRevived
@@ -82,7 +85,9 @@ WitAqua | https://github.com/WitAqua | https://witaqua.org
 Wtf!OS | https://github.com/Wtf-OS | 
 YAAP | https://github.com/YAAP | https://t.me/yaapcommon, https://t.me/yaapupdates
 Yasvara AOSP | https://github.com/Yasvara | 
-ZeroOne-OS | https://github.com/ZeroOne-OS | 
+YugenProject Staging | https://github.com/Yugen-AOSP-Staging | 
+ZeroOne-OS | https://github.com/ZeroOne-OS | https://t.me/onlydev_group
+zzop13t | https://github.com/zzop13t | 
 
 ## Android 16
 
@@ -96,7 +101,6 @@ GazaOS | https://github.com/GazaOS | https://t.me/GazaOS
 LOS Modified | https://github.com/LOSModified |
 Lunaris-AOSP | https://github.com/Lunaris-AOSP | https://t.me/lunaris_hub, https://t.me/lunaris_update, https://t.me/lunaris_dailyUP
 MINI-V Android | https://github.com/MINI-V-Android | 
-NervAOSP | https://github.com/NervAOSP |
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
 StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
