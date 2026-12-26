@@ -1,9 +1,9 @@
 ROM Name | ROM Organization | ROM TG/Discord/Website
 -------:|:-------------------------|:-------------------------
 Alch3myOS | https://github.com/Alch3myOS | https://t.me/LibraAlch3my
+AlphaDroid | https://github.com/AlphaDroid-Project | https://t.me/alphadroid_chat
 Altair ROM | https://github.com/AltairROM |
 Android Open Source Project Mirror (unofficial) | https://github.com/aosp-mirror-neo | https://android.googlesource.com
-Androidfuckery | https://github.com/androidfuckery |
 aospa-shadedark | https://github.com/aospa-shadedark |
 AresOS | https://github.com/AresOS-AOSP
 ASCP | https://github.com/Pixelify-AOSP | https://t.me/ascp_marble, https://t.me/ascpos_marble
@@ -36,7 +36,6 @@ ExpressiveOS | https://github.com/ExpressiveOS |
 Frosty | https://github.com/frosty-aosp |
 Fundamental OS | https://github.com/FundamentalOS | https://fundamentalos.org
 GrapheneOS | https://github.com/GrapheneOS | https://t.me/GrapheneOS
-Good4Nothing-AOSP | https://github.com/Good4Nothing-AOSP | https://t.me/G4NChat
 GraphiumOS | https://github.com/GraphiumOS | 
 HachimiAOSP | https://github.com/HachimiAOSP | 
 Halcyon | https://github.com/halcyonproject | https://t.me/hlcynprjct, https://t.me/hlcynprjctchat
@@ -45,6 +44,7 @@ halogenOS | https://github.com/halogenOS | https://t.me/halogenOS, https://disco
 HaloUI | https://github.com/HaloUI-AOSP |
 haretic | https://github.com/haretic | https://t.me/haretic_r1
 HertzifyOS | https://github.com/HertzifyOS | https://t.me/HertzifyOS
+HiruOS | https://github.com/HiruOS | 
 IchthysOS | https://github.com/kusti420 | https://t.me/IchthysOS
 KleeUI | https://github.com/KleeUI |
 LightningOS AOSP | https://github.com/LightningOS-AOSP | https://t.me/LightningOSaosp
@@ -70,11 +70,11 @@ Project Matrixx Revived | https://github.com/Project-Matrixx-Revived |
 Project Mist OS | https://github.com/Project-Mist-OS | https://t.me/MistOSDiscussion, https://t.me/MistOSUpdate
 Project Shinkai | https://github.com/ShinkaiProject | https://t.me/Mnskkyy
 ProjectSakura | https://github.com/ProjectSakura-Stagging | https://t.me/ProjectSakuraChat
+qara33 | https://github.com/qara33 | 
 QPR2 A17 Staging | https://github.com/QPR2-A17-Staging | 
 ResurrectedRemixOS | https://github.com/ResurrectedRemixOS | https://t.me/+qLz0jQ_ERZRlM2Ux, https://t.me/RR_Updates, https://t.me/OP13CustomRoms, https://t.me/OnePlus11CustomRoms
 Rising Revived OSS | https://github.com/RisingOS-Revived | https://t.me/RisingRevived
 RuriseOS | https://github.com/RuriseOS |
-SHIFTPHONES | https://github.com/SHIFTPHONES | https://shift.eco
 StrixOS | https://github.com/Project-StrixOS | 
 Superior OS | https://github.com/SuperiorOS | https://t.me/superioros, https://t.me/superior_os
 The Clover Project | https://github.com/The-Clover-Project | https://t.me/TheCloverProject_Chat, https://t.me/The_Clover_Project
@@ -87,6 +87,7 @@ YAAP | https://github.com/YAAP | https://t.me/yaapcommon, https://t.me/yaapupdat
 Yasvara AOSP | https://github.com/Yasvara | 
 YugenProject Staging | https://github.com/Yugen-AOSP-Staging | 
 ZeroOne-OS | https://github.com/ZeroOne-OS | https://t.me/onlydev_group
+Zeyy Playground | https://github.com/Zeyy-Playground | 
 zzop13t | https://github.com/zzop13t | 
 
 ## Android 16
@@ -94,7 +95,6 @@ zzop13t | https://github.com/zzop13t |
 ROM Name | ROM Organization | ROM TG/Discord/Website
 -------:|:-------------------------|:-------------------------
 AICP | https://github.com/AICP | https://discord.gg/nMQUVRD
-AlphaDroid | https://github.com/AlphaDroid-Project | https://t.me/alphadroid_chat
 AndroidOne Experience | https://github.com/AndroidOne-Experience | 
 ArkUI.Project | https://github.com/ArkUI-Project | https://ark-ui.org
 GazaOS | https://github.com/GazaOS | https://t.me/GazaOS
