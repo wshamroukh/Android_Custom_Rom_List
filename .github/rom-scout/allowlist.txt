@@ -3,3 +3,13 @@
 FundamentalOS
 ClovaOS
 AthenaOs-onyx
+helluvaOS
+LOS-PC
+Los-Refined
+nekoos-rom
+NotengOS
+prjkt-scalar
+reve-aosp
+SkyzenOS
+stakwork
+StarsOffOrbit
