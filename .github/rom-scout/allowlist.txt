@@ -13,3 +13,6 @@ reve-aosp
 SkyzenOS
 stakwork
 StarsOffOrbit
+BlissOS
+suicora
+temp-XephiraOS
