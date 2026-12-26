@@ -16,6 +16,7 @@ AyakaUI | https://github.com/AyakaUI | https://t.me/AyakaUIChat, https://t.me/Ay
 BaikalOS | https://github.com/baikalos | https://baikalos.ru
 BenzeneOS | https://github.com/BenzeneOS | 
 BlazeAOSP | https://github.com/ProjectBlaze-Staging | 
+BlissOS | https://github.com/BlissOS | https://t.me/blissx86, https://t.me/androidgenericpc, https://discord.gg/F9n5gbdNy2, https://blissos.org
 BlissROMs | https://github.com/BlissRoms | https://t.me/Team_Bliss_Community, https://t.me/BlissROM_Updates
 Bootleggers-ROTL | https://github.com/Bootleggers-ROTL | https://t.me/keepthebootleg
 brokenlab | https://github.com/cringe-stuff-at-2am | 
@@ -86,7 +87,9 @@ RuriseOS | https://github.com/RuriseOS |
 Stakwork & Sphinx | https://github.com/stakwork | 
 Starlight | https://github.com/StarsOffOrbit | 
 StrixOS | https://github.com/Project-StrixOS | 
+suicora | https://github.com/suicora | 
 Superior OS | https://github.com/SuperiorOS | https://t.me/superioros, https://t.me/superior_os
+temp-XephiraOS | https://github.com/temp-XephiraOS | 
 The Clover Project | https://github.com/The-Clover-Project | https://t.me/TheCloverProject_Chat, https://t.me/The_Clover_Project
 The XPerience Project | https://github.com/TheXPerienceProject | https://t.me/xperiencechat, https://t.me/xperiencereleases
 uwuAOSP | https://github.com/uwuAOSP | https://uwuaosp.uwuniverse.org
