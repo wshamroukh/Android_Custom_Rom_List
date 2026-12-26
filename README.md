@@ -8,6 +8,7 @@ aospa-shadedark | https://github.com/aospa-shadedark |
 AresOS | https://github.com/AresOS-AOSP
 ASCP | https://github.com/Pixelify-AOSP | https://t.me/ascp_marble, https://t.me/ascpos_marble
 Atelier | https://github.com/Atelier-AOSP | 
+AthenaOs onyx | https://github.com/AthenaOs-onyx | 
 Aurora-AOSP | https://github.com/Aurora-AOSP | 
 AviumUI | https://github.com/AviumUI | https://t.me/aviumuichat, https://t.me/avium_update, https://t.me/AviumUI
 AxionAOSP | https://github.com/AxionAOSP | https://t.me/AxionOS_android_chat, https://t.me/AxionOS_android, https://t.me/AxionOS_android_builders
@@ -25,6 +26,7 @@ CarbonOS-Rom | https://github.com/CarbonOS-Rom | https://t.me/CarbonOSaosp
 CharaROM | https://github.com/CharaROMAndroid | https://t.me/bunnypaddev
 CipherOS | https://github.com/CipherOS | https://cipheros.org.in
 clo-for-macan | https://github.com/clo-for-macan | 
+ClovaOS | https://github.com/ClovaOS | 
 crDroid | https://github.com/crdroidandroid | https://t.me/crDroidAndroid, https://t.me/crDroidUpdates
 DeltaPrjkts Main Orgs. /// Lunar TempoUX | https://github.com/DeltaPrjkts | https://t.me/deltaprjkts
 DerpFest AOSP | https://github.com/DerpFest-AOSP | https://t.me/DerpFestAOSP, https://t.me/derpfestupdates
