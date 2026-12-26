@@ -36,7 +36,6 @@ Edith-AOSP | https://github.com/Edith-AOSP |
 Evolution X | https://github.com/Evolution-X | https://discord.gg/Evolution-X, https://t.me/EvolutionXOfficialROM, https://t.me/EvolutionXOfficial, https://t.me/EvolutionXUpdates
 ExpressiveOS | https://github.com/ExpressiveOS | 
 Frosty | https://github.com/frosty-aosp |
-Fundamental OS | https://github.com/FundamentalOS | https://fundamentalos.org
 GrapheneOS | https://github.com/GrapheneOS | https://t.me/GrapheneOS
 GraphiumOS | https://github.com/GraphiumOS | 
 HachimiAOSP | https://github.com/HachimiAOSP | 
