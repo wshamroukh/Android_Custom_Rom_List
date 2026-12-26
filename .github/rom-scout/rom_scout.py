@@ -692,12 +692,14 @@ def classify(v, days, now, existing, deny, allow):
     mtxt = f"manifest last updated {mage}d ago" if mage is not None else "no manifest found"
 
     if login in existing:
-        if login in allow:                       # allowlist forgives inactivity, but still places by version
+        # keeplist = never removed (still placed by version). The allowlist only skips review
+        # when a ROM is added; once listed it follows the same removal rules as every row.
+        if login in CTX.get("keep", set()):
             if t == "latest":
-                return "MAIN", f"allowlisted; {vtxt}; {seen}"
+                return "MAIN", f"keeplisted; {vtxt}; {seen}"
             if t == "previous":
-                return "PREV", f"allowlisted; {vtxt}; {seen}"
-            return "KEEP", f"allowlisted; {vtxt}; {seen}"
+                return "PREV", f"keeplisted; {vtxt}; {seen}"
+            return "KEEP", f"keeplisted; {vtxt}; {seen}"
         if not v.get("manifests"):
             return "REMOVE", f"no manifest repo found (add 'owner repo' to manifests.txt if it has one); {seen}"
         if stale_mani:
@@ -972,7 +974,8 @@ def main():
     ap.add_argument("--discover-days", type=int, default=None, help="search window (default = --days)")
     ap.add_argument("--terms", default="frameworks_base,packages_apps_Settings,frameworks_native,frameworks_opt_telephony")
     ap.add_argument("--deny", default=".github/rom-scout/denylist.txt")
-    ap.add_argument("--allow", default=".github/rom-scout/allowlist.txt")
+    ap.add_argument("--allow", default=".github/rom-scout/allowlist.txt", help="add without review")
+    ap.add_argument("--keep", default=".github/rom-scout/keeplist.txt", help="never remove, even when inactive")
     ap.add_argument("--versions", default=".github/rom-scout/versions.txt", help="'owner version' lines to fix a ROM's Android version")
     ap.add_argument("--manifests", default=".github/rom-scout/manifests.txt",
                     help="'owner repo' lines naming a ROM's manifest repo when its name doesn't say so")
@@ -1000,6 +1003,8 @@ def main():
     existing = {r["owner"] for r in rows}
     section = {r["owner"]: r["section"] for r in rows}
     deny, allow = read_list(a.deny), read_list(a.allow)
+    CTX["keep"] = read_list(a.keep) if os.path.exists(a.keep) else set()
+    allow = allow | CTX["keep"]                  # a kept ROM is also added without review
     CTX["manifestMaxAge"] = a.manifest_max_age
     CTX["manifestPins"] = {}
     if os.path.exists(a.manifests):

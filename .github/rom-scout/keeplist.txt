@@ -1,0 +1,5 @@
+# One GitHub owner login per line. These ROMs are NEVER removed from the list,
+# even when inactive or their manifest goes stale (they still move between the
+# Android 17 list and the older-Android section by version).
+# The allowlist is different: it only adds a ROM without review; after that the
+# normal removal rules apply.
