@@ -216,7 +216,7 @@ query($login:String!, $after:String){
     ... on User { name bio websiteUrl }
     repositories(first:100, after:$after, ownerAffiliations:[OWNER], orderBy:{field:PUSHED_AT,direction:DESC}){
       totalCount pageInfo{ hasNextPage endCursor }
-      nodes{ name pushedAt isArchived isFork }
+      nodes{ name pushedAt isArchived isFork description }
     }
   }
 }"""
@@ -305,8 +305,17 @@ def verify_owner(gh: GitHub, login: str, hint_repos: list[str], now: dt.datetime
     cutoff_60 = now - dt.timedelta(days=60)
     # A ROM must have a manifest repo named "android" or containing "manifest";
     # local_manifest(s) repos belong to device / personal orgs and do not count.
-    mani = [n for n in names if (n.lower() == "android" or "manifest" in n.lower())
-            and not re.search(r"local_manifest|kernel|device", n.lower().replace("-", "_"))]
+    # Also accept a repo whose description calls it the manifest (BlissRoms/stable_releases),
+    # and anything pinned in manifests.txt.
+    def is_manifest(r):
+        n = r["name"].lower().replace("-", "_")
+        if re.search(r"local_manifest|kernel|device", n):
+            return False
+        desc = (r.get("description") or "").lower()
+        return n == "android" or "manifest" in n or (
+            re.search(r"\bmanifests?\b", desc) and not re.search(r"local|device|kernel", desc))
+    pinned = [x for x in CTX.get("manifestPins", {}).get(login.lower(), []) if x in names]
+    mani = list(dict.fromkeys(pinned + [r["name"] for r in repos if is_manifest(r)]))
     info = {
         "login": d["login"], "type": d["__typename"], "url": d["url"],
         "name": (d.get("name") or "").strip() or d["login"],
@@ -328,7 +337,7 @@ def verify_owner(gh: GitHub, login: str, hint_repos: list[str], now: dt.datetime
     parts = [f'm{i}: repository(owner:{gql_str(login)}, name:{gql_str(n)}){{ name defaultBranchRef{{ {REF_FIELDS} }} '
              f'a: refs(refPrefix:"refs/heads/", first:100){{ nodes{{ {REF_FIELDS} }} }} '
              f'z: refs(refPrefix:"refs/heads/", last:100){{ nodes{{ {REF_FIELDS} }} }} {readme_fields()} }}'
-             for i, n in enumerate(mani[:4])]
+             for i, n in enumerate(mani[:6])]
     parts.append(f'p: repository(owner:{gql_str(login)}, name:".github"){{ '
                  f'r0: object(expression:"HEAD:profile/README.md"){{ ... on Blob {{ text }} }} }}')
     d2 = gql_parts(gh, parts, login)
@@ -344,6 +353,8 @@ def verify_owner(gh: GitHub, login: str, hint_repos: list[str], now: dt.datetime
                 defaults[v["name"]] = v["defaultBranchRef"]["name"]
             cands += [(t, v["name"], br) for br, t in _refs(v) if t <= now + dt.timedelta(days=1)]
     info["links"] = extract_links(texts, d.get("websiteUrl") or "")
+    real = [t for t, _, _ in cands]
+    info["manifestLastCommit"] = iso(max(real)) if real else None
 
     # ---- C: read the manifest XML on the newest two branches + the default branch
     cands.sort(reverse=True)
@@ -524,7 +535,7 @@ def extract_links(texts, website):
 
 
 # ---------------------------------------------------------------- 4. classify
-CACHE_VER = 4
+CACHE_VER = 5
 GENERIC_VENDORS = re.compile(
     r"^(qcom.*|qti|google.*|gms|pixel.*|gapps|opengapps|microg|extras?|interfaces|patches|patchset|crowdin|partner.*|"
     r"addons?|prebuilts?|firmware|lindroid|custom|support|codeaurora|clo|aosp|ota|updater|overlays?|themes?|apps|"
@@ -675,9 +686,22 @@ def classify(v, days, now, existing, deny, allow):
     seen = f"last ROM commit {age}d ago" if age is not None else "no ROM commit found"
     vtxt = f"Android {ver}" if ver else "Android version unknown"
 
+    mage = (now - _dt(v["manifestLastCommit"])).days if v.get("manifestLastCommit") else None
+    max_age = CTX.get("manifestMaxAge", 365)
+    stale_mani = mage is not None and mage > max_age
+    mtxt = f"manifest last updated {mage}d ago" if mage is not None else "no manifest found"
+
     if login in existing:
-        if login in allow:
+        if login in allow:                       # allowlist forgives inactivity, but still places by version
+            if t == "latest":
+                return "MAIN", f"allowlisted; {vtxt}; {seen}"
+            if t == "previous":
+                return "PREV", f"allowlisted; {vtxt}; {seen}"
             return "KEEP", f"allowlisted; {vtxt}; {seen}"
+        if not v.get("manifests"):
+            return "REMOVE", f"no manifest repo found (add 'owner repo' to manifests.txt if it has one); {seen}"
+        if stale_mani:
+            return "REMOVE", f"{mtxt} (more than {max_age}d) - abandoned manifest; {seen}"
         active = (age is not None and age <= days) or v.get("activeRepos60d", 0) >= 3
         if active and not (age is not None and age <= days):
             seen += f" (kept: {v.get('activeRepos60d', 0)} repos pushed in 60d)"
@@ -697,6 +721,8 @@ def classify(v, days, now, existing, deny, allow):
         return "REJECT", "denylisted"
     if age is None or age > days:
         return "REJECT", seen
+    if stale_mani and login not in allow:
+        return "REJECT", f"{mtxt} (more than {max_age}d) - abandoned manifest"
     if login in allow:
         if t == "old":
             return "REJECT", f"allowlisted, but {vtxt} is older than Android {L - 1}"
@@ -948,6 +974,10 @@ def main():
     ap.add_argument("--deny", default=".github/rom-scout/denylist.txt")
     ap.add_argument("--allow", default=".github/rom-scout/allowlist.txt")
     ap.add_argument("--versions", default=".github/rom-scout/versions.txt", help="'owner version' lines to fix a ROM's Android version")
+    ap.add_argument("--manifests", default=".github/rom-scout/manifests.txt",
+                    help="'owner repo' lines naming a ROM's manifest repo when its name doesn't say so")
+    ap.add_argument("--manifest-max-age", type=int, default=365,
+                    help="a manifest not updated in this many days counts as abandoned")
     ap.add_argument("--cache-hours", type=float, default=20)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--limit", type=int, default=0, help="verify at most N new owners (quick test)")
@@ -970,6 +1000,13 @@ def main():
     existing = {r["owner"] for r in rows}
     section = {r["owner"]: r["section"] for r in rows}
     deny, allow = read_list(a.deny), read_list(a.allow)
+    CTX["manifestMaxAge"] = a.manifest_max_age
+    CTX["manifestPins"] = {}
+    if os.path.exists(a.manifests):
+        for ln in open(a.manifests, encoding="utf-8"):
+            f = ln.split("#")[0].split()
+            if len(f) >= 2:
+                CTX["manifestPins"].setdefault(f[0].lower(), []).append(f[1])
     log(f"{len(rows)} existing ROM rows ({sum(1 for r in rows if r['section'] == 'prev')} in an older-Android "
         f"section), {len(deny)} denylisted, {len(allow)} allowlisted")
 
@@ -1101,7 +1138,8 @@ def main():
     org = ("Org", lambda v: f"[{v['login']}](https://github.com/{v['login']})")
     nm = ("Name", lambda v: v.get("listedName") or v.get("name", ""))
     andr = ("Android", lambda v: f"{v['androidVersion']} ({v.get('versionSource')})" if v.get("androidVersion") else "?")
-    mbr = ("Manifest", lambda v: v.get("manifestBranch") or "-")
+    mbr = ("Manifest", lambda v: (v.get("manifestBranch") or "-") +
+           (f" (updated {v['manifestLastCommit'][:10]})" if v.get("manifestLastCommit") else ""))
     lc = ("Last ROM commit", lambda v: (v.get("lastCommit") or "-")[:10]
           + (f" ({v.get('lastCommitRepo')}@{v['lastCommitBranch']}, {v.get('activitySource')})" if v.get("lastCommitBranch") else ""))
     why = ("Why", lambda v: v.get("why", ""))

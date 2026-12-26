@@ -1,0 +1,4 @@
+# owner  manifest-repo
+# Use when a ROM's manifest repo isn't named "android" / "*manifest*" and its
+# description doesn't say "manifest" either. Lines are case-insensitive for the owner.
+BlissRoms stable_releases
