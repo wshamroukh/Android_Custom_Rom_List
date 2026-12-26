@@ -2,4 +2,4 @@
 # Add anything you rejected during review (device-tree orgs, kernel orgs, personal staging, mirrors you don't want).
 15168142
 genie-rom
-BlissOS
+OpWatch-Os
