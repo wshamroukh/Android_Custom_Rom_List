@@ -45,6 +45,7 @@ Halcyon - Calla Lily | https://github.com/hlcyn-callalily |
 halogenOS | https://github.com/halogenOS | https://t.me/halogenOS, https://discord.gg/jqEvUNWHWD, https://t.me/xos_news
 HaloUI | https://github.com/HaloUI-AOSP |
 haretic | https://github.com/haretic | https://t.me/haretic_r1
+helluvaOS | https://github.com/helluvaOS | 
 HertzifyOS | https://github.com/HertzifyOS | https://t.me/HertzifyOS
 HiruOS | https://github.com/HiruOS | 
 IchthysOS | https://github.com/kusti420 | https://t.me/IchthysOS
@@ -52,13 +53,17 @@ KleeUI | https://github.com/KleeUI |
 LightningOS AOSP | https://github.com/LightningOS-AOSP | https://t.me/LightningOSaosp
 LineageOS | https://github.com/LineageOS | https://t.me/Lineageos_group, https://t.me/LineageOS_Global
 LMODroid (LibreMobileOS) | https://github.com/LMODroid | https://t.me/LMODroid_Discussion, https://t.me/LMODroid_Updates
+LOS-PC | https://github.com/LOS-PC | 
+Los-Refined | https://github.com/Los-Refined | 
 LumineDroid | https://github.com/LumineDroid | https://t.me/LumineDroidChat, https://t.me/LumineDroidNews
 matlineage | https://github.com/matlineage | 
 Miku UI | https://github.com/Miku-UI | https://t.me/mikuuirelease
 MosaicOS | https://github.com/Mosaic-OS | https://mosaicos.io
 nasgoros | https://github.com/nasgoros | 
+nekoos-rom | https://github.com/nekoos-rom | 
 Neoteric-OS | https://github.com/Neoteric-OS | https://t.me/neotericfam, https://t.me/NeotericOS_Chat
 NEXTAOSP | https://github.com/NEXTAOSP | 
+NotengOS | https://github.com/NotengOS | 
 OrionOS | https://github.com/OrionOS-Project | https://t.me/OrionOS_Update, https://t.me/OrionOS_prjkt, https://orionos.tech
 Paranoid (AOSPA) | https://github.com/AOSPA | https://t.me/stayparanoid, https://t.me/paranoidandroidofficial
 PenguinOS | https://github.com/Project-PenguinOS | https://t.me/PenguinOSChatroom, https://t.me/PenguinOSChannel
@@ -70,13 +75,17 @@ Project 404 | https://github.com/P-404 | https://t.me/project_404, https://t.me/
 Project Infinity X | https://github.com/ProjectInfinity-X | https://t.me/InfinityXGroup, https://t.me/InfinityXUpdate, https://t.me/ProjectInfinityX
 Project Matrixx Revived | https://github.com/Project-Matrixx-Revived | 
 Project Mist OS | https://github.com/Project-Mist-OS | https://t.me/MistOSDiscussion, https://t.me/MistOSUpdate
+Project Scalar | https://github.com/prjkt-scalar | 
 Project Shinkai | https://github.com/ShinkaiProject | https://t.me/Mnskkyy
 ProjectSakura | https://github.com/ProjectSakura-Stagging | https://t.me/ProjectSakuraChat
 qara33 | https://github.com/qara33 | 
 QPR2 A17 Staging | https://github.com/QPR2-A17-Staging | 
 ResurrectedRemixOS | https://github.com/ResurrectedRemixOS | https://t.me/+qLz0jQ_ERZRlM2Ux, https://t.me/RR_Updates, https://t.me/OP13CustomRoms, https://t.me/OnePlus11CustomRoms
+ReveAosp | https://github.com/reve-aosp | 
 Rising Revived OSS | https://github.com/RisingOS-Revived | https://t.me/RisingRevived
 RuriseOS | https://github.com/RuriseOS |
+Stakwork & Sphinx | https://github.com/stakwork | 
+Starlight | https://github.com/StarsOffOrbit | 
 StrixOS | https://github.com/Project-StrixOS | 
 Superior OS | https://github.com/SuperiorOS | https://t.me/superioros, https://t.me/superior_os
 The Clover Project | https://github.com/The-Clover-Project | https://t.me/TheCloverProject_Chat, https://t.me/The_Clover_Project
@@ -105,5 +114,6 @@ Lunaris-AOSP | https://github.com/Lunaris-AOSP | https://t.me/lunaris_hub, https
 MINI-V Android | https://github.com/MINI-V-Android | 
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
+SkyzenOS | https://github.com/SkyzenOS | 
 StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
 YRRPs | https://github.com/YRRPs | 
