@@ -41,7 +41,6 @@ GrapheneOS | https://github.com/GrapheneOS | https://t.me/GrapheneOS
 GraphiumOS | https://github.com/GraphiumOS | 
 HachimiAOSP | https://github.com/HachimiAOSP | 
 Halcyon | https://github.com/halcyonproject | https://t.me/hlcynprjct, https://t.me/hlcynprjctchat
-Halcyon - Calla Lily | https://github.com/hlcyn-callalily |
 halogenOS | https://github.com/halogenOS | https://t.me/halogenOS, https://discord.gg/jqEvUNWHWD, https://t.me/xos_news
 HaloUI | https://github.com/HaloUI-AOSP |
 haretic | https://github.com/haretic | https://t.me/haretic_r1
@@ -56,6 +55,7 @@ LMODroid (LibreMobileOS) | https://github.com/LMODroid | https://t.me/LMODroid_D
 LOS-PC | https://github.com/LOS-PC | 
 Los-Refined | https://github.com/Los-Refined | 
 LumineDroid | https://github.com/LumineDroid | https://t.me/LumineDroidChat, https://t.me/LumineDroidNews
+Marble playground | https://github.com/Xms-labs | 
 matlineage | https://github.com/matlineage | 
 Miku UI | https://github.com/Miku-UI | https://t.me/mikuuirelease
 MosaicOS | https://github.com/Mosaic-OS | https://mosaicos.io
@@ -89,6 +89,7 @@ Starlight | https://github.com/StarsOffOrbit |
 StrixOS | https://github.com/Project-StrixOS | 
 suicora | https://github.com/suicora | 
 Superior OS | https://github.com/SuperiorOS | https://t.me/superioros, https://t.me/superior_os
+Synkæon | https://github.com/Synkaeon | https://t.me/SynkaeonChat, https://discord.gg/kRJuWw3cHW
 temp-XephiraOS | https://github.com/temp-XephiraOS | 
 The Clover Project | https://github.com/The-Clover-Project | https://t.me/TheCloverProject_Chat, https://t.me/The_Clover_Project
 The XPerience Project | https://github.com/TheXPerienceProject | https://t.me/xperiencechat, https://t.me/xperiencereleases
@@ -116,6 +117,5 @@ Lunaris-AOSP | https://github.com/Lunaris-AOSP | https://t.me/lunaris_hub, https
 MINI-V Android | https://github.com/MINI-V-Android | 
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
-SkyzenOS | https://github.com/SkyzenOS | 
 StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
 YRRPs | https://github.com/YRRPs | 
