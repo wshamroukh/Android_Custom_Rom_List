@@ -601,6 +601,8 @@ def android_version(branch):
     return None
 
 
+COPY_RE = re.compile(r"(^|[^a-z])(staging|stagging|personal|fork|forks|devs?|development|test|testing|"
+                     r"builds?|builder|ci|mirror|backup)([^a-z]|$)", re.I)
 DEVICE_RE = re.compile(
     r"(^|[-_])(sm\d{4}|sdm\d{3}|msm\d{4}|mt\d{4}|sd\d{3}|\d{4}[-_]?lab|op\d{1,2}[a-z]?|oneplus|oplus|xiaomi|redmi|poco|"
     r"lenovo|samsung|galaxy|motorola|moto|realme|nothing|pixel\d|nord\d*|giulia|pipa|marble|peridot|nuwa|"
@@ -691,6 +693,8 @@ def classify(v, days, now, existing, deny, allow):
     stale_mani = mage is not None and mage > max_age
     mtxt = f"manifest last updated {mage}d ago" if mage is not None else "no manifest found"
 
+    if login in existing and login in deny and login not in CTX.get("keep", set()):
+        return "REMOVE", "denylisted"
     if login in existing:
         # keeplist = never removed (still placed by version). The allowlist only skips review
         # when a ROM is added; once listed it follows the same removal rules as every row.
@@ -737,27 +741,19 @@ def classify(v, days, now, existing, deny, allow):
         return "REJECT", "mirror / CI org (every repo pushed recently, no ROM manifest)"
     if not v["manifests"]:
         return "REJECT", "no manifest / android repo (private or personal org)"
-    if own < 5:
-        return "REJECT", f"manifest pulls only {own} own projects (device / build org)"
     if t == "old":
         return "REJECT", f"{vtxt} (older than Android {L - 1})"
-    mf = v["manifests"]
-    if len(mf) >= 2 and not any(m.lower().replace("-", "_") in CANON_MANIFESTS for m in mf):
-        v["reviewKind"] = "variant"
-        return "REVIEW", f"{vtxt}; several other-ROM manifests ({', '.join(mf[:3])}) - looks like a builder org"
-    flags = related_flags(v)
-    if flags:
-        v["reviewKind"] = "variant"
-        return "REVIEW", f"{vtxt}; " + "; ".join(flags)
+    # Fully automatic from here: every org is either added or skipped, never sent to review.
+    v["skipKind"] = "auto"
     if t == "unknown":
-        return "REVIEW", f"{vtxt} - could not read it from the manifest"
-    if own >= 15 and v["aospLikeRepos"] >= 8:
-        v["target"] = "main" if t == "latest" else "prev"
-        return "ACCEPT", f"{vtxt}; {seen}; manifest {v.get('manifestBranch')} pulls {own} own projects"
-    reasons = [f"manifest pulls only {own} own projects"] if own < 15 else []
-    if v["aospLikeRepos"] < 8:
-        reasons.append(f"only {v['aospLikeRepos']} AOSP-layout repos")
-    return "REVIEW", f"{vtxt}; " + "; ".join(reasons)
+        return "REJECT", f"{vtxt} - could not read it from the manifest"
+    label = f"{v['login']} {v.get('name') or ''}"
+    if COPY_RE.search(label) or DEVICE_RE.search(v["login"]) or DEVICE_RE.search(
+            re.sub(r"\s+", "-", v.get("name") or "")):
+        return "REJECT", f"{vtxt}; staging / personal / device-port org"
+    v.pop("skipKind", None)
+    v["target"] = "main" if t == "latest" else "prev"
+    return "ACCEPT", f"{vtxt}; {seen}; manifest {v.get('manifestBranch')} pulls {own} own projects"
 
 
 def detect_latest(results, days, now, min_roms):
@@ -1173,7 +1169,9 @@ def main():
                f"\n## Existing - {'would be removed (skipped)' if removal_note else 'removed'} ({len(buckets['REMOVE'])})\n",
                tbl(buckets["REMOVE"], ex_cols),
                f"\n## Existing - left where they are ({len(unknown)})\n", tbl(unknown, ex_cols)]
-    review = review_sections(buckets["REVIEW"], tbl, new_cols)
+    auto = [v for v in buckets["REJECT"] if v.get("skipKind") == "auto"]
+    review = [f"\n## New - skipped automatically: active Android {latest - 1}/{latest} orgs that failed a rule ({len(auto)})\n",
+              tbl(auto, new_cols)]
     tail = [f"\n## Errors ({len(buckets['ERROR'])})\n",
             tbl(buckets["ERROR"], [("Org", lambda v: v['login']), ("Error", lambda v: v.get('why'))]),
             f"\n_Rejected: {len(buckets['REJECT'])} (of which {rej_old} on Android {latest - 2} or older) - see candidates.json_\n"]
