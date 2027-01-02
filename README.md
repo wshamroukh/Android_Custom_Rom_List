@@ -6,6 +6,7 @@ Altair ROM | https://github.com/AltairROM |
 Android Open Source Project Mirror (unofficial) | https://github.com/aosp-mirror-neo | https://android.googlesource.com
 aospa-shadedark | https://github.com/aospa-shadedark |
 AresOS | https://github.com/AresOS-AOSP
+ArkUI.Project | https://github.com/ArkUI-Project | https://ark-ui.org
 ASCP | https://github.com/Pixelify-AOSP | https://t.me/ascp_marble, https://t.me/ascpos_marble
 Atelier | https://github.com/Atelier-AOSP | 
 AthenaOs onyx | https://github.com/AthenaOs-onyx | 
@@ -28,6 +29,7 @@ CharaROM | https://github.com/CharaROMAndroid | https://t.me/bunnypaddev
 CipherOS | https://github.com/CipherOS | https://cipheros.org.in
 clo-for-macan | https://github.com/clo-for-macan | 
 ClovaOS | https://github.com/ClovaOS | 
+Cosmic-OS | https://github.com/Cosmic-OS | https://Cosmic-OS.github.io
 crDroid | https://github.com/crdroidandroid | https://t.me/crDroidAndroid, https://t.me/crDroidUpdates
 DeltaPrjkts Main Orgs. /// Lunar TempoUX | https://github.com/DeltaPrjkts | https://t.me/deltaprjkts
 DerpFest AOSP | https://github.com/DerpFest-AOSP | https://t.me/DerpFestAOSP, https://t.me/derpfestupdates
@@ -37,6 +39,7 @@ Edith-AOSP | https://github.com/Edith-AOSP |
 Evolution X | https://github.com/Evolution-X | https://discord.gg/Evolution-X, https://t.me/EvolutionXOfficialROM, https://t.me/EvolutionXOfficial, https://t.me/EvolutionXUpdates
 ExpressiveOS | https://github.com/ExpressiveOS | 
 Frosty | https://github.com/frosty-aosp |
+Fundamental OS | https://github.com/FundamentalOS | https://fundamentalos.org
 GrapheneOS | https://github.com/GrapheneOS | https://t.me/GrapheneOS
 GraphiumOS | https://github.com/GraphiumOS | 
 HachimiAOSP | https://github.com/HachimiAOSP | 
@@ -44,7 +47,8 @@ Halcyon | https://github.com/halcyonproject | https://t.me/hlcynprjct, https://t
 halogenOS | https://github.com/halogenOS | https://t.me/halogenOS, https://discord.gg/jqEvUNWHWD, https://t.me/xos_news
 HaloUI | https://github.com/HaloUI-AOSP |
 haretic | https://github.com/haretic | https://t.me/haretic_r1
-helluvaOS | https://github.com/helluvaOS | 
+helluvaOS | https://github.com/helluvaOS | https://android.helluvaos.com
+HenshinOS | https://github.com/HenshinOS | 
 HertzifyOS | https://github.com/HertzifyOS | https://t.me/HertzifyOS
 HiruOS | https://github.com/HiruOS | 
 IchthysOS | https://github.com/kusti420 | https://t.me/IchthysOS
@@ -52,7 +56,6 @@ KleeUI | https://github.com/KleeUI |
 LightningOS AOSP | https://github.com/LightningOS-AOSP | https://t.me/LightningOSaosp
 LineageOS | https://github.com/LineageOS | https://t.me/Lineageos_group, https://t.me/LineageOS_Global
 LMODroid (LibreMobileOS) | https://github.com/LMODroid | https://t.me/LMODroid_Discussion, https://t.me/LMODroid_Updates
-LOS-PC | https://github.com/LOS-PC | 
 Los-Refined | https://github.com/Los-Refined | 
 LumineDroid | https://github.com/LumineDroid | https://t.me/LumineDroidChat, https://t.me/LumineDroidNews
 Marble playground | https://github.com/Xms-labs | 
@@ -75,7 +78,7 @@ Project 404 | https://github.com/P-404 | https://t.me/project_404, https://t.me/
 Project Infinity X | https://github.com/ProjectInfinity-X | https://t.me/InfinityXGroup, https://t.me/InfinityXUpdate, https://t.me/ProjectInfinityX
 Project Matrixx Revived | https://github.com/Project-Matrixx-Revived | 
 Project Mist OS | https://github.com/Project-Mist-OS | https://t.me/MistOSDiscussion, https://t.me/MistOSUpdate
-Project Scalar | https://github.com/prjkt-scalar | 
+Project Scalar | https://github.com/prjkt-scalar | https://prjkt-scalar.github.io
 Project Shinkai | https://github.com/ShinkaiProject | https://t.me/Mnskkyy
 ProjectSakura | https://github.com/ProjectSakura-Stagging | https://t.me/ProjectSakuraChat
 qara33 | https://github.com/qara33 | 
@@ -86,7 +89,9 @@ Rising Revived OSS | https://github.com/RisingOS-Revived | https://t.me/RisingRe
 RuriseOS | https://github.com/RuriseOS |
 Stakwork & Sphinx | https://github.com/stakwork | 
 Starlight | https://github.com/StarsOffOrbit | 
+StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
 StrixOS | https://github.com/Project-StrixOS | 
+STX-Staging | https://github.com/stx-staging | 
 suicora | https://github.com/suicora | 
 Superior OS | https://github.com/SuperiorOS | https://t.me/superioros, https://t.me/superior_os
 Synkæon | https://github.com/Synkaeon | https://t.me/SynkaeonChat, https://discord.gg/kRJuWw3cHW
@@ -110,12 +115,10 @@ ROM Name | ROM Organization | ROM TG/Discord/Website
 -------:|:-------------------------|:-------------------------
 AICP | https://github.com/AICP | https://discord.gg/nMQUVRD
 AndroidOne Experience | https://github.com/AndroidOne-Experience | 
-ArkUI.Project | https://github.com/ArkUI-Project | https://ark-ui.org
 GazaOS | https://github.com/GazaOS | https://t.me/GazaOS
 LOS Modified | https://github.com/LOSModified |
 Lunaris-AOSP | https://github.com/Lunaris-AOSP | https://t.me/lunaris_hub, https://t.me/lunaris_update, https://t.me/lunaris_dailyUP
 MINI-V Android | https://github.com/MINI-V-Android | 
 NullSet Zone | https://github.com/nullset-zone | https://nullset.zone
 petalOS | https://github.com/petalFTW | 
-StatiXOS | https://github.com/StatiXOS | https://t.me/StatiXOSReleases
 YRRPs | https://github.com/YRRPs | 
